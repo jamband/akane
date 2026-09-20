@@ -8,6 +8,7 @@
     "types": ["node"],
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
-    "noEmit": true
+    "noEmit": true,
+    "strict": true
   }
 }
